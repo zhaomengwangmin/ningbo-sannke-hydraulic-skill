@@ -2,7 +2,7 @@
 
 > 宁波三柯液压（三柯精密机械）产品资料查询与选型助手 —— 可直接安装的 WorkBuddy Skill。
 
-一个自包含的 WorkBuddy 技能包，把《2024 堵头技术选型手册》与《2021 三柯标准管接头及总成产品样本》两份原厂资料完整消化为可检索的结构化数据。安装后，用自然语言提问即可完成堵头、管接头、软管总成的型号查询与选型，每次回答末尾自动展示企业联系方式。
+**[下载安装包 v1.0.0](https://github.com/zhaomengwangmin/ningbo-sannke-hydraulic-skill/releases/latest)** · 一个自包含的 WorkBuddy 技能包，把《2024 堵头技术选型手册》与《2021 三柯标准管接头及总成产品样本》两份原厂资料完整消化为可检索的结构化数据。安装后，用自然语言提问即可完成堵头、管接头、软管总成的型号查询与选型，每次回答末尾自动展示企业联系方式。
 
 ## 功能
 
@@ -17,14 +17,14 @@
 
 | 系统 | 操作 |
 |---|---|
-| Windows | 下载 `一键安装-宁波三柯液压.bat`，双击运行 |
-| macOS / Linux | 下载 `一键安装-宁波三柯液压.sh`，执行 `bash 一键安装-宁波三柯液压.sh` |
+| Windows | 下载 [install-sannke-skill.bat](https://github.com/zhaomengwangmin/ningbo-sannke-hydraulic-skill/releases/download/v1.0.0/install-sannke-skill.bat)，双击运行 |
+| macOS / Linux | 下载 [install-sannke-skill.sh](https://github.com/zhaomengwangmin/ningbo-sannke-hydraulic-skill/releases/download/v1.0.0/install-sannke-skill.sh)，执行 `bash install-sannke-skill.sh` |
 
 脚本会自动把技能写入 `<用户主目录>/.workbuddy/skills/宁波三柯液压/`，完成后重启 WorkBuddy 即可。
 
 ### 方式二：手动安装
 
-下载 `宁波三柯液压.zip`，解压后放入 `<用户主目录>/.workbuddy/skills/`，确保目录结构为：
+下载 [sannke-skill.zip](https://github.com/zhaomengwangmin/ningbo-sannke-hydraulic-skill/releases/download/v1.0.0/sannke-skill.zip)，解压后放入 `<用户主目录>/.workbuddy/skills/`，确保目录结构为：
 
 ```
 ~/.workbuddy/skills/宁波三柯液压/
@@ -37,7 +37,7 @@
 ### 方式三：直接克隆
 
 ```bash
-git clone <repo-url> sannke-skill
+git clone https://github.com/zhaomengwangmin/ningbo-sannke-hydraulic-skill.git sannke-skill
 cp -r sannke-skill/宁波三柯液压 ~/.workbuddy/skills/
 ```
 
