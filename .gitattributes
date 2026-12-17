@@ -1,0 +1,7 @@
+# Shell scripts must keep LF endings to run on macOS/Linux
+*.sh text eol=lf
+# Windows batch scripts require CRLF
+*.bat text eol=crlf
+# Docs and data: let git normalize
+*.md text
+*.zip binary
